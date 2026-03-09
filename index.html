@@ -435,7 +435,7 @@
             videoGridPage.classList.add('hidden');
             videoPlayerPage.classList.remove('hidden');
             
-            mainVideoPlayerIframe.src = `https://www.youtube.com/embed/${video.youtubevideoid}?autoplay=1&rel=0`;
+            mainVideoPlayerIframe.src = `https://www.youtube-nocookie.com/embed/${v.youtubeVideoId}?autoplay=1&rel=0&modestbranding=1`;
             
             videoTitleElem.textContent = video.title;
             videoUploaderElem.textContent = video.uploader;
